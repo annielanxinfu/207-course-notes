@@ -35,7 +35,7 @@ public class RegistrationForm {
     firstRow.add(new TextField(12));
 
     JPanel secondRow = new JPanel();
-    secondRow.add(new JLabel("First name: "));
+    secondRow.add(new JLabel("Last name: "));
     secondRow.add(new TextField(12));
 
     JPanel buttonRow = new JPanel();
